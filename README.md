@@ -1,5 +1,7 @@
 # Contoso iPad EAP-TLS Wi-Fi build
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Scripts for standing up certificate-based (EAP-TLS) Wi-Fi on Contoso-managed
 iPads against `Contoso-Secure`, alongside (not replacing) the existing
 PEAP/MSCHAPv2 policy used by domain-joined Windows machines.
